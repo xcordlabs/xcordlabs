@@ -185,12 +185,19 @@ const samzy = {
 
 ---
 
-<h2 align="center">🌍 Let's Connect</h2>
+<h2 align="center">🌐 Let's Connect</h2>
 
-<div align="center">
+<p align="center">
   <a href="https://github.com/xcordlabs">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <a href="https://t.me/devsamzy">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="https://whatsapp.com/channel/0029VbDJWL9J3jv4ASm3Ib0w">
+    <img src="https://img.shields.io/badge/WhatsApp_Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+</p>
 
   <br/><br/>
 
