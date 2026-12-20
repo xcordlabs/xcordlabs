@@ -1,8 +1,4 @@
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,100:10b981&height=180&section=header&text=DEV.%20SAMZY&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20Bot%20Developer&descAlignY=57&descColor=d1fae5" width="100%" />
-
 # Hi, I'm Dev. Samzy <img src="https://media.giphy.com/media/hvRJLFzcasR4ia7z/giphy.gif" width="30" />
 
 <a href="https://github.com/xcordlabs">
